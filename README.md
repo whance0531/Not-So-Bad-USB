@@ -39,6 +39,13 @@ This project is designed to educate users on the ability of hackers to modify eq
 <img width="1918" height="910" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/37c54375-2cea-4515-8df0-0a067a7204c9" />
 
 - use Preferred 3d modeling software to design housing (I use Onshape, it is open source and free)
+
+<img width="4000" height="3000" alt="1000007550" src="https://github.com/user-attachments/assets/e3e9af50-5402-4b7b-a142-d88467cfe4b3" />
+<img width="3000" height="4000" alt="1000007551" src="https://github.com/user-attachments/assets/0f23d2c5-1c7b-428d-aac8-1259b66b5560" />
+<img width="3000" height="4000" alt="1000007552" src="https://github.com/user-attachments/assets/33c2cc6f-029e-4296-bbef-addb63a73690" />
+
+
+
 - I used a rubber USB A cover from a headset I purchased as an insert to get a protective and snug fit over the male end and set tolerances tight enough the housing would hold the rubber without it staying on the male housing
 
 ## Summary 
